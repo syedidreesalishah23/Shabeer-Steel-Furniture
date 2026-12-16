@@ -1,171 +1,207 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101820">
-<title>Shabeer Steel Furniture</title>
+<title>Shabeer Steel Furniture | Official Catalogue</title>
 <style>
-:root{--bg:#0d141b;--panel:#17232d;--panel2:#202f3b;--gold:#e0ad55;--white:#f5f7f8;--muted:#aab7c2;--line:#344653}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
-header{background:linear-gradient(120deg,#101820,#263b49);padding:26px 16px 22px;text-align:center;border-bottom:2px solid var(--gold)}
-.logo{width:62px;height:62px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 10px;font-size:30px}
-h1{font-size:clamp(25px,6vw,38px);margin:5px 0;color:var(--gold);letter-spacing:.5px}
-header p{margin:8px 0;color:#e0e6eb}.address{font-size:14px;color:var(--muted)}
-nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:14px;background:#111b23;position:sticky;top:0;z-index:5}
-nav a,button{border:0;border-radius:9px;padding:11px 15px;font-weight:bold;text-decoration:none;cursor:pointer}
-nav a{background:var(--panel2);color:white;font-size:14px}
-.wrap{max-width:1150px;margin:auto;padding:22px 15px}
-.hero{background:linear-gradient(120deg,#263b49,#15212a);border:1px solid var(--line);border-radius:18px;padding:25px;margin-bottom:22px}
-.hero h2{font-size:clamp(23px,5vw,34px);margin:0 0 10px}.hero p{color:var(--muted);line-height:1.6;margin:0 0 16px}
-.gold{background:var(--gold);color:#171b1e}.outline{background:transparent;color:white;border:1px solid var(--gold)}
-.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:25px 0 14px}
-.section-title h2{margin:0;font-size:23px}
-.filters{display:flex;gap:8px;overflow:auto;padding:3px 0 12px}
-.filters button{white-space:nowrap;background:var(--panel2);color:white}
-.filters button.active{background:var(--gold);color:#15191d}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.card img{width:100%;height:175px;object-fit:cover;background:#263541;display:block}
-.card-body{padding:14px}.card h3{margin:0 0 7px;font-size:18px}.card p{color:var(--muted);font-size:13px;line-height:1.45;min-height:35px;margin:0 0 10px}
-.price{font-size:19px;color:var(--gold);font-weight:bold;margin:9px 0 12px}
-.actions{display:flex;gap:8px}.actions button{flex:1;padding:10px 8px;font-size:13px}
-.whatsapp{background:#168c54;color:white}.edit{background:#314553;color:white}
-footer{text-align:center;color:var(--muted);padding:30px 15px;border-top:1px solid var(--line);margin-top:35px;font-size:14px}
-.panel{display:none;background:#14212a;border:1px solid var(--gold);padding:17px;border-radius:14px;margin:20px 0}
-.panel.show{display:block}.panel h2{margin-top:0;color:var(--gold)}
-input,select,textarea{width:100%;padding:11px;border-radius:8px;border:1px solid var(--line);background:#0d171e;color:white;margin:5px 0 12px;font-size:15px}
-label{font-size:13px;color:var(--muted)}
-.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
-.small{font-size:12px;color:var(--muted);line-height:1.5}
-.admin-actions{display:flex;gap:8px;flex-wrap:wrap}
-.hidden{display:none!important}
-@media(max-width:500px){.wrap{padding:16px 12px}.hero{padding:19px}.card img{height:190px}}
+*{box-sizing:border-box}
+body{margin:0;background:#101820;color:#fff;font-family:Arial,sans-serif}
+header{padding:28px 15px;text-align:center;background:linear-gradient(135deg,#101820,#344b5b);border-bottom:3px solid #e0ad55}
+.logo{font-size:45px}
+h1{color:#e0ad55;font-size:clamp(24px,5vw,36px);margin:8px 0}
+header p{margin:8px;color:#ddd}
+.address{color:#e0ad55;font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:#17232d;padding:14px;text-align:center}
+nav a{color:white;text-decoration:none;margin:8px;font-size:13px;font-weight:bold}
+.container{max-width:1150px;margin:auto;padding:18px}
+.hero{padding:30px 22px;background:linear-gradient(120deg,#263b49,#17232d);border-radius:15px;margin:15px 0 25px}
+.hero h2{font-size:29px;color:#e0ad55}
+.hero p{line-height:1.7;color:#ddd}
+button{border:0;border-radius:9px;padding:12px 18px;font-weight:bold;cursor:pointer}
+.gold{background:#e0ad55;color:#111}
+.whatsapp{background:#168c54;color:white;width:100%;margin-top:10px}
+h2.section{color:#e0ad55;margin-top:30px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:12px 0}
+.filters button{background:#263b49;color:white;white-space:nowrap}
+.filters button.active{background:#e0ad55;color:#111}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:#1c2b36;border:1px solid #40515e;border-radius:14px;overflow:hidden}
+.card img{width:100%;height:205px;object-fit:cover;display:block;background:#344653}
+.card h3{color:#e0ad55;margin:13px}
+.card p{color:#ddd;margin:13px;font-size:14px;min-height:35px;line-height:1.5}
+.price{color:#e0ad55;font-weight:bold;margin:13px}
+.card button{margin:0 13px 14px;width:calc(100% - 26px)}
+.contact{background:#263b49;padding:25px;border-radius:15px;margin-top:35px;text-align:center}
+.contact p{line-height:1.7}
+.contact a{color:white}
+footer{text-align:center;padding:25px;color:#bbb;line-height:1.8}
 </style>
 </head>
 <body>
+
 <header>
-  <div class="logo">⚒</div>
-  <h1>SHABEER STEEL FURNITURE</h1>
-  <p>Quality Steel & Iron Furniture • Made to Order</p>
-  <div class="address">Jatiyal Road, Opposite Street No. 9</div>
+<div class="logo">⚒️</div>
+<h1>SHABEER STEEL FURNITURE</h1>
+<p>Quality Steel & Iron Furniture</p>
+<div class="address">Jatiyal Road, Opposite Street No. 9</div>
 </header>
+
 <nav>
-  <a href="#products">Furniture Catalogue</a>
-  <a href="#contact">Contact & Orders</a>
-  <a href="#admin" onclick="showAdmin(event)">Admin</a>
+<a href="#home">HOME</a>
+<a href="#products">FURNITURE</a>
+<a href="#contact">CONTACT</a>
 </nav>
-<main class="wrap">
-  <section class="hero">
-    <h2>Strong. Stylish. Made for Your Home.</h2>
-    <p>Explore our steel and iron furniture collection. Choose a product and order directly on WhatsApp. Custom sizes and designs are welcome.</p>
-    <a href="#products"><button class="gold">View Furniture</button></a>
-  </section>
 
-  <section id="admin" class="panel">
-    <h2>Owner Admin Panel</h2>
-    <div id="loginBox">
-      <p class="small">Enter the demo admin PIN to manage products. Change the PIN in the HTML code before publishing if needed.</p>
-      <label>Admin PIN</label><input id="pin" type="password" placeholder="Enter PIN">
-      <button class="gold" onclick="login()">Unlock Admin</button>
-      <p id="loginMsg" class="small"></p>
-    </div>
-    <div id="adminBox" class="hidden">
-      <p class="small">Add products, edit prices, or remove items. Changes are saved in this browser only. To share updates with all visitors, a cloud database and secure owner login must be connected.</p>
-      <div class="form-grid">
-        <div><label>Product name</label><input id="pName" placeholder="e.g. Steel Double Bed"></div>
-        <div><label>Category</label><select id="pCategory"></select></div>
-        <div><label>Price (PKR)</label><input id="pPrice" type="number" min="0" placeholder="e.g. 25000"></div>
-        <div><label>Image URL</label><input id="pImage" placeholder="Paste product image link"></div>
-      </div>
-      <label>Short description</label><textarea id="pDesc" rows="2" placeholder="Size, colour, material or details"></textarea>
-      <div class="admin-actions">
-        <button class="gold" onclick="saveProduct()">Save Product</button>
-        <button class="outline" onclick="clearForm()">Clear Form</button>
-      </div>
-      <hr style="border-color:#344653;margin:18px 0">
-      <label>WhatsApp number (country code + number, digits only)</label>
-      <input id="waNumber" inputmode="numeric" placeholder="Example: 923001234567">
-      <button class="gold" onclick="saveNumber()">Save WhatsApp Number</button>
-      <p class="small">Pakistan numbers should start with 92, without the first 0. Example format: 923xxxxxxxxx.</p>
-      <button class="outline" onclick="logout()">Lock Admin</button>
-    </div>
-  </section>
+<main class="container">
 
-  <section id="products">
-    <div class="section-title"><h2>Our Steel Furniture</h2><span class="small" id="count"></span></div>
-    <div class="filters" id="filters"></div>
-    <div class="grid" id="productGrid"></div>
-  </section>
+<section class="hero" id="home">
+<h2>Welcome to Shabeer Steel Furniture</h2>
+<p>
+Strong, stylish and durable furniture for your home.
+Explore our furniture catalogue and contact us directly
+for prices, custom sizes, colours and designs.
+</p>
+<a href="#products"><button class="gold">EXPLORE FURNITURE</button></a>
+</section>
 
-  <section id="contact" class="hero" style="margin-top:28px">
-    <h2>Order on WhatsApp</h2>
-    <p>Choose any item and tap the WhatsApp order button. Ask us about custom sizes, colours and designs.</p>
-    <button class="whatsapp" onclick="contactWhatsApp()">Contact Shabeer Steel Furniture</button>
-    <p class="small" style="margin-top:12px">Address: Jatiyal Road, Opposite Street No. 9</p>
-  </section>
+<h2 class="section" id="products">Our Furniture Collection</h2>
+<div class="filters" id="filters"></div>
+<div class="grid" id="productsGrid"></div>
+
+<section class="contact" id="contact">
+<h2>Contact & Order</h2>
+<p>SHABEER STEEL FURNITURE</p>
+<p>📍 Jatiyal Road, Opposite Street No. 9</p>
+<p>📱 0315 5420133</p>
+<button class="whatsapp" onclick="contactWhatsApp()">
+🟢 ORDER ON WHATSAPP
+</button>
+</section>
+
 </main>
-<footer>© <span id="year"></span> Shabeer Steel Furniture • Steel & Iron Furniture</footer>
+
+<footer>
+© 2026 Shabeer Steel Furniture
+<br>Quality Steel & Iron Furniture
+<br>Jatiyal Road, Opposite Street No. 9
+</footer>
+
 <script>
-const ADMIN_PIN = "2580"; // Change this PIN before publishing.
-const categories = ["All","Steel Beds","Steel Sofas","Steel Tables","Steel Cupboards & Almari","Dressing Tables","Dining Tables","Room Tables","Steel Chairs","Steel Stools","Steel Windows","Custom Furniture"];
-const starter = [
-["Steel Double Bed","Steel Beds","Made-to-order steel bed frame. Ask for size and colour.","https://loremflickr.com/800/600/steel,metal,bed"],
-["Steel Sofa Set","Steel Sofas","Steel-frame sofa design for your home.","https://loremflickr.com/800/600/metal,steel,sofa"],
-["Steel Table","Steel Tables","Strong steel table for home or office.","https://loremflickr.com/800/600/metal,steel,table"],
-["Steel Cupboard","Steel Cupboards & Almari","Steel storage cupboard with custom shelves.","https://loremflickr.com/800/600/steel,metal,cupboard"],
-["Steel Dressing Table","Dressing Tables","Dressing table with mirror and steel frame.","https://loremflickr.com/800/600/metal,dressing,table"],
-["Steel Dining Table","Dining Tables","Dining table made to your required size.","https://loremflickr.com/800/600/steel,dining,table"],
-["Steel Room Table","Room Tables","Compact steel side or room table.","https://loremflickr.com/800/600/metal,side,table"],
-["Steel Chairs","Steel Chairs","Durable steel chairs for home and business.","https://loremflickr.com/800/600/metal,steel,chair"],
-["Steel Stool","Steel Stools","Steel stools in different sizes and designs.","https://loremflickr.com/800/600/metal,steel,stool"],
-["Steel Window","Steel Windows","Custom steel window frames and designs.","https://loremflickr.com/800/600/steel,metal,window"],
-["Custom Steel Furniture","Custom Furniture","Share your design or measurements for a custom order.","https://loremflickr.com/800/600/metal,furniture,workshop"]
+const WHATSAPP = "923155420133";
+
+const items = [
+{
+name:"Steel Double Beds",
+cat:"Beds",
+desc:"Strong and stylish bed designs for your bedroom.",
+img:"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900&auto=format&fit=crop"
+},
+{
+name:"Steel Sofa Sets",
+cat:"Sofas",
+desc:"Beautiful sofa designs for home and living rooms.",
+img:"https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&auto=format&fit=crop"
+},
+{
+name:"Steel Tables",
+cat:"Tables",
+desc:"Durable tables for home and office.",
+img:"https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=900&auto=format&fit=crop"
+},
+{
+name:"Steel Cupboards & Almari",
+cat:"Cupboards",
+desc:"Storage and cupboard designs.",
+img:"https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=900&auto=format&fit=crop"
+},
+{
+name:"Steel Chairs",
+cat:"Chairs",
+desc:"Modern chairs for home and business.",
+img:"https://images.unsplash.com/photo-1503602642458-232111445657?w=900&auto=format&fit=crop"
+},
+{
+name:"Dining Tables",
+cat:"Dining",
+desc:"Dining tables and matching seating designs.",
+img:"https://images.unsplash.com/photo-1617802690992-15d93263d3a9?w=900&auto=format&fit=crop"
+},
+{
+name:"Dressing Tables",
+cat:"Dressing",
+desc:"Beautiful dressing and bedroom furniture.",
+img:"https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900&auto=format&fit=crop"
+},
+{
+name:"Steel Stools",
+cat:"Stools",
+desc:"Strong and practical stool designs.",
+img:"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900&auto=format&fit=crop"
+},
+{
+name:"Custom Steel Furniture",
+cat:"Custom",
+desc:"Bring your own design and measurements.",
+img:"https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=900&auto=format&fit=crop"
+}
 ];
-let products = JSON.parse(localStorage.getItem("ssf_products") || "null") || starter.map((x,i)=>({id:i+1,name:x[0],category:x[1],desc:x[2],image:x[3],price:0}));
-let selected = "All", editingId = null, unlocked = false;
-const $ = id => document.getElementById(id);
-function saveData(){localStorage.setItem("ssf_products",JSON.stringify(products));}
-function number(){return localStorage.getItem("ssf_whatsapp")||"";}
-function money(v){return v>0 ? "Rs. "+Number(v).toLocaleString("en-PK") : "Price on request";}
+
+let selected = "All";
+
 function drawFilters(){
-  $("filters").innerHTML=categories.map(c=>`<button class="${selected===c?'active':''}" onclick="chooseCategory(${JSON.stringify(c)})">${c}</button>`).join("");
+const cats=["All",...new Set(items.map(x=>x.cat))];
+document.getElementById("filters").innerHTML=cats.map(c=>
+`<button class="${selected===c?'active':''}" onclick="filterItems('${c}')">${c}</button>`
+).join("");
 }
-function chooseCategory(c){selected=c;drawFilters();drawProducts();}
+
+function filterItems(c){
+selected=c;
+drawFilters();
+drawProducts();
+}
+
 function drawProducts(){
-  const list=products.filter(p=>selected==="All"||p.category===selected);
-  $("count").textContent=list.length+" items";
-  $("productGrid").innerHTML=list.map(p=>`
-  <article class="card">
-    <img src="${safe(p.image)}" alt="${safe(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x500/263541/ffffff?text=Steel+Furniture';">
-    <div class="card-body"><h3>${safe(p.name)}</h3><p>${safe(p.desc||"Steel and iron furniture. Contact us for details.")}</p>
-    <div class="price">${money(p.price)}</div>
-    <div class="actions"><button class="whatsapp" onclick="order(${p.id})">WhatsApp Order</button>${unlocked?`<button class="edit" onclick="editProduct(${p.id})">Edit</button><button class="edit" onclick="removeProduct(${p.id})">Delete</button>`:""}</div></div>
-  </article>`).join("");
+const list=items.filter(x=>selected==="All"||x.cat===selected);
+
+document.getElementById("productsGrid").innerHTML=list.map((p,i)=>`
+<article class="card">
+<img src="${p.img}" alt="${p.name}" loading="lazy"
+onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=900'">
+<h3>${p.name}</h3>
+<p>${p.desc}</p>
+<div class="price">Price on Request</div>
+<button class="whatsapp" onclick="order(${i})">
+🟢 WhatsApp Order
+</button>
+</article>
+`).join("");
 }
-function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function order(id){
- const p=products.find(x=>x.id===id), n=number();
- if(!n){alert("WhatsApp number is not set yet. Open Admin and save the business number.");return;}
- const msg=`Assalam-o-Alaikum, I want to order/inquire about: ${p.name}. Price: ${money(p.price)}. Please share details.`;
- window.open("https://wa.me/"+n+"?text="+encodeURIComponent(msg),"_blank");
+
+function order(index){
+const p=items[index];
+const msg="Assalam-o-Alaikum! I am interested in "+
+p.name+". Please send me available designs, pictures and prices.";
+window.open(
+"https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg),
+"_blank"
+);
 }
-function contactWhatsApp(){const n=number();if(!n){alert("Please set the WhatsApp number in Admin first.");return;}window.open("https://wa.me/"+n+"?text="+encodeURIComponent("Assalam-o-Alaikum, I want to know about Shabeer Steel Furniture."),"_blank");}
-function showAdmin(e){if(e)e.preventDefault();$("admin").classList.toggle("show");$("admin").scrollIntoView({behavior:"smooth"});}
-function login(){if($("pin").value===ADMIN_PIN){unlocked=true;$("loginBox").classList.add("hidden");$("adminBox").classList.remove("hidden");$("waNumber").value=number();drawProducts();}else{$("loginMsg").textContent="Incorrect PIN. Try again.";}}
-function logout(){unlocked=false;$("loginBox").classList.remove("hidden");$("adminBox").classList.add("hidden");$("pin").value="";drawProducts();}
-function clearForm(){editingId=null;["pName","pPrice","pImage","pDesc"].forEach(id=>$(id).value="");}
-function saveProduct(){
- const name=$("pName").value.trim();if(!name){alert("Please enter product name.");return;}
- const item={id:editingId||Date.now(),name,category:$("pCategory").value,price:Number($("pPrice").value)||0,image:$("pImage").value.trim()||"https://placehold.co/800x500/263541/ffffff?text=Steel+Furniture",desc:$("pDesc").value.trim()};
- if(editingId){products=products.map(p=>p.id===editingId?item:p);}else{products.unshift(item);}
- saveData();clearForm();drawProducts();alert("Product saved in this browser.");
+
+function contactWhatsApp(){
+const msg="Assalam-o-Alaikum! I want to contact Shabeer Steel Furniture.";
+window.open(
+"https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg),
+"_blank"
+);
 }
-function editProduct(id){const p=products.find(x=>x.id===id);if(!p)return;editingId=id;$("pName").value=p.name;$("pCategory").value=p.category;$("pPrice").value=p.price;$("pImage").value=p.image;$("pDesc").value=p.desc;$("admin").scrollIntoView({behavior:"smooth"});}
-function removeProduct(id){if(confirm("Delete this product?")){products=products.filter(p=>p.id!==id);saveData();drawProducts();}}
-function saveNumber(){const n=$("waNumber").value.replace(/\D/g,"");if(n.length<10){alert("Enter a valid WhatsApp number with country code.");return;}localStorage.setItem("ssf_whatsapp",n);alert("WhatsApp number saved in this browser.");}
-$("pCategory").innerHTML=categories.filter(c=>c!=="All").map(c=>`<option>${c}</option>`).join("");
-$("year").textContent=new Date().getFullYear();drawFilters();drawProducts();
+
+drawFilters();
+drawProducts();
 </script>
+
 </body>
 </html>
